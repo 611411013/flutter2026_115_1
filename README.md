@@ -29,10 +29,10 @@
 
    ```bat
    cd ..
-   git clone https://github.com/你的帳號/flutter20251227.git
+   git clone https://github.com/你的帳號/flutter2026_115_1.git
    ```
 
-   請確保 clone 後的 `flutter20251227` 和 `PortableDev-tools` 在同一層。如果該資料夾名稱已存在，請在 `git clone` 命令最後加上另一個資料夾名稱。
+   請確保 clone 後的 `flutter2026_115_1` 和 `PortableDev-tools` 在同一層。如果該資料夾名稱已存在，請在 `git clone` 命令最後加上另一個資料夾名稱。
 3. 進入新 clone 的資料夾，雙擊其中的 `Start-VSCode.bat`。若工具資料夾尚不存在，先執行該專案內的 `Setup.bat`。
 4. 修改程式並執行測試；在 VS Code 終端機依序執行：
 
