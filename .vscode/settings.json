@@ -1,0 +1,4 @@
+{
+  "dart.flutterSdkPath": "${workspaceFolder}/../PortableDev-tools/flutter",
+  "python.defaultInterpreterPath": "${workspaceFolder}/../PortableDev-tools/python/python.exe"
+}
